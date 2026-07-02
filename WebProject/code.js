@@ -133,7 +133,7 @@ function hoverWindow(feature, layer, populationData, employmentData) {
 
     // Function for the dynamic popup, so it shows the correct one based on the chosen metric
     layer.bindPopup(function () {
-        const currentMetric = dropdown.value; // Katsotaan dropdownin tila NYT
+        const currentMetric = dropdown.value;
         
         // Pop up HTML (RETURN VALUES ARE AI GENERATED CODE BY ChatGPT), way cleaner than creating each HTML element using code
         if (currentMetric === "Population") {
