@@ -1,33 +1,67 @@
+/* General styles */
+/* Styles used are mix of Bootstrap and custom css styles */
+
 html {
     scroll-behavior: smooth;
 }
 
 #map {
-    height: 600px;
-    width: 100%;
+    height: 500px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
 }
 
-.map-box {
-    border: 1px solid #e0e0e0;     
-    border-radius: 13px;
-    overflow: hidden;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-    margin-top: 15px;
+
+.map-body {
+    padding: 0;
+    margin-bottom: 1rem;
 }
 
-#chart {
-  margin-top: 20px;
-  width: 100%;
-  max-width: 800px;
-  font-family: sans-serif;
+.card {
+  border: 0;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.267); /* A faint shadow looks nice*/
 }
 
-#chart-title {
+.checkbox-container {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+    color: #495057;
+
+}
+
+.form-style {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+}
+
+
+.form-select {
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#download-button {
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 7px;
+  font-weight: 600;
+}
+
+.chart-title {
     text-align: center;
-    font-family: sans-serif;
-    color: #2c3e50;
-    margin-top: 30px;
-    margin-bottom: 0px;
-    font-size: 1.5rem;
-    font-weight: 600;
 }
