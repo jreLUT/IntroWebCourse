@@ -14,10 +14,13 @@ let map = null; // Saves the map object
 let municipalityLayers = {}; // Saves the layers for each municipality to zoom in when searched
 
 
-// Function to show the history of the municipality
+
+// Function to show the history of the municipality (AI was used to help with the logic of this function. Such as the dictionary and arary for the years and values.) The large majority is completely written by me.
 // USES TWO DIFFERENT QUERIES FOR POPULATION AND EMPLOYMENT
-// 1. Population, 2. Employment %
 // Population data shows years 1990-2025, Employment data shows years 1990-2024, there was no data for 2025 employment yet. And leaving 2025 population out seems stupid.
+
+// NOTE: Some municipalities (mainly Swedish speaking coastal municipalities such as Raseborg, Pargas, Kimitoön, Kristinestad, Nykarleby and Närpes) return an error or Data not found.
+// This is due to how their names are in the query are in Swedish, but in Finnish on the map... 
 async function showHistory(muniName, metric) {
     const titleH2 = document.getElementById("chart-title");
     const muniCode = muniCodeMap[muniName];
